@@ -63,27 +63,39 @@ Anchor/
 * Git & GitHub
 
 ---
+
 ### Installation & Setup
 
-1️⃣ Clone the Repository
+#### 1️⃣ Clone the Repository
+
+```bash
 git clone https://github.com/your-username/anchor.git
 cd anchor
+```
 
-2️⃣ Backend Setup
+#### 2️⃣ Backend Setup
+
+```bash
 cd backend
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
+```
 
-3️⃣ Frontend Setup
+#### 3️⃣ Frontend Setup
+
+```bash
 cd frontend-react
 npm install
 npm start
+```
 
-4️⃣ Run Backend Server
+#### 4️⃣ Run the Backend Server
+
+```bash
 cd backend
 python app.py
-
+```
 ---
 
 ## How It Works
