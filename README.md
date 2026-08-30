@@ -1,14 +1,16 @@
 # Anchor
 
-**AI-Powered Marine Pollution Monitoring & Risk Analysis System**
+**AI-Powered Marine Ecosystem Monitoring & Risk Analysis System**
 
 ---
 
 ## Overview
 
-Anchor is an intelligent environmental monitoring system designed to analyze marine pollution levels and assess associated risks. It integrates data processing, predictive analysis, and visualization to provide meaningful insights for decision-making.
+Anchor is an AI-powered marine ecosystem monitoring system designed to provide a clearer understanding of ocean health and pollution conditions.
 
-The system evaluates pollution indices, confidence levels, and risk categories, helping users understand environmental conditions effectively.
+The system combines environmental data analysis with deep learning–based marine species recognition to evaluate water quality, analyze pollution levels, forecast pollution trends, and assess associated environmental risks. It presents these insights through an interactive interface, allowing users to explore conditions across different marine regions and better understand how environmental factors can affect marine ecosystems.
+
+Anchor brings together pollution assessment, predictive analysis, risk evaluation, and computer vision into a single platform for marine environmental monitoring.
 
 ---
 
