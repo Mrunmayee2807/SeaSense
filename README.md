@@ -1,33 +1,33 @@
-# 🌊 SeaSense
+# Anchor
 
 **AI-Powered Marine Pollution Monitoring & Risk Analysis System**
 
 ---
 
-## 📌 Overview
+## Overview
 
-SeaSense is an intelligent environmental monitoring system designed to analyze marine pollution levels and assess associated risks. It integrates data processing, predictive analysis, and visualization to provide meaningful insights for decision-making.
+Anchor is an intelligent environmental monitoring system designed to analyze marine pollution levels and assess associated risks. It integrates data processing, predictive analysis, and visualization to provide meaningful insights for decision-making.
 
 The system evaluates pollution indices, confidence levels, and risk categories, helping users understand environmental conditions effectively.
 
 ---
 
-## 🚀 Features
+## Features
 
-* 📊 Pollution Index Analysis
-* ⚠️ Risk Level Classification (Low / Moderate / High)
-* 📈 Confidence Score Evaluation
-* 🧠 Data-driven Predictions using Machine Learning
-* 🌐 Interactive Frontend Dashboard
-* 🔗 REST API-based Backend Communication
-* 🐳 Docker Support for Easy Deployment
+* Pollution Index Analysis
+* Risk Level Classification (Low / Moderate / High)
+* Confidence Score Evaluation
+* Data-driven Predictions using Machine Learning
+* Interactive Frontend Dashboard
+* REST API-based Backend Communication
+* Docker Support for Easy Deployment
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
-SeaSense/
+Anchor/
 │
 ├── backend/              # Backend (API, ML models, processing)
 ├── frontend-react/       # Frontend (React UI)
@@ -61,57 +61,7 @@ SeaSense/
 * Git & GitHub
 
 ---
-
-## 🛠️ Installation & Setup
-
-### 1️⃣ Clone the Repository
-
-```
-git clone https://github.com/your-username/seasense.git
-cd seasense
-```
-
----
-
-### 2️⃣ Backend Setup
-
-```
-cd backend
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-```
-
----
-
-### 3️⃣ Frontend Setup
-
-```
-cd frontend-react
-npm install
-npm start
-```
-
----
-
-### 4️⃣ Run Backend Server
-
-```
-cd backend
-python app.py
-```
-
----
-
-### 🐳 Docker Setup (Optional)
-
-```
-docker-compose up --build
-```
-
----
-
-## 📊 How It Works
+## How It Works
 
 1. User inputs environmental data
 2. Backend processes data using ML models
@@ -123,8 +73,7 @@ docker-compose up --build
 4. Results are displayed on the frontend dashboard
 
 ---
-
-## 🎯 Use Cases
+## Use Cases
 
 * Environmental Monitoring Agencies
 * Smart City Systems
@@ -133,7 +82,7 @@ docker-compose up --build
 
 ---
 
-## ⚠️ Important Notes
+## Important Notes
 
 * Virtual environments (`venv/`, `.venv/`) are excluded from the repository
 * Large model files should not be pushed to GitHub
@@ -141,19 +90,19 @@ docker-compose up --build
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome. Feel free to fork the repository and submit a pull request.
 
 ---
 
-## 📜 License
+## License
 
 This project is for academic and educational purposes.
 
 ---
 
-## 👨‍💻 Authors
+## Authors
 
 **Alisha Kirtikar**
 **Shriram Kulkarni**
@@ -163,7 +112,7 @@ Third Year Computer Engineering Student
 
 ---
 
-## 🌟 Future Enhancements
+## Future Enhancements
 
 * Real-time IoT sensor integration
 * Advanced predictive analytics
